@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up | MAYserives</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">M</div>
+        <div>
+          <span class="brand-name">MAYserives</span>
+          <span class="brand-tag">Join the marketplace</span>
+        </div>
+      </div>
+      <nav class="topnav">
+        <a href="index.html#services">Services</a>
+        <a href="index.html#categories">Categories</a>
+        <a href="all-services.html">All Services</a>
+        <a href="pro.html">For Pros</a>
+        <a href="index.html#how">How it works</a>
+        <a href="index.html#reviews">Reviews</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <a class="button button-secondary" href="index.html">Back Home</a>
+    </header>
+
+    <section class="signup-hero">
+      <div class="hero-copy">
+        <span class="eyebrow">Create your account</span>
+        <h1>Join MAYserives and hire trusted pros faster.</h1>
+        <p>Sign up to manage quotes, schedule jobs, and discover specialists built for your home projects.</p>
+      </div>
+      <div class="signup-panel">
+        <div class="signup-card">
+          <h2>Sign up</h2>
+          <p class="card-subtitle">It only takes a minute to create your account.</p>
+          <form id="signup-form" class="signup-form">
+            <label>
+              Full name
+              <input type="text" name="name" placeholder="Jane Doe" required />
+            </label>
+            <label>
+              Email address
+              <input type="email" name="email" placeholder="jane@example.com" required />
+            </label>
+            <label>
+              Password
+              <input type="password" name="password" placeholder="Create a secure password" required />
+            </label>
+            <label class="radio-group">
+              <span>Account type</span>
+              <div>
+                <label class="radio-option"><input type="radio" name="accountType" value="customer" checked /> Customer</label>
+                <label class="radio-option"><input type="radio" name="accountType" value="pro" /> Service provider</label>
+              </div>
+            </label>
+            <button class="button button-primary" type="submit">Create account</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature-strip">
+      <div class="feature-card">
+        <strong>Instant access</strong>
+        <span>Browse verified professionals after signup.</span>
+      </div>
+      <div class="feature-card">
+        <strong>Secure profiles</strong>
+        <span>Keep your information safe with two-step verification.</span>
+      </div>
+      <div class="feature-card">
+        <strong>Smart booking</strong>
+        <span>Schedule services with clarity and convenience.</span>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>
+        <h3>Ready to get started?</h3>
+        <p>Create your account and unlock faster home service booking.</p>
+      </div>
+      <div class="footer-actions">
+        <a class="button button-secondary" href="index.html">Return home</a>
+      </div>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "mayservices-site",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "npx http-server . -p 4321 -c-1",
+    "preview": "npx http-server . -p 4321 -c-1",
+    "mobile:start": "cd mobile && npx expo start"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

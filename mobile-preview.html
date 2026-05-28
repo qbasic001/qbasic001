@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mobile Preview | MAYserives</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">M</div>
+        <div>
+          <span class="brand-name">MAYserives</span>
+          <span class="brand-tag">Mobile preview</span>
+        </div>
+      </div>
+      <nav class="topnav">
+        <a href="index.html">Homepage</a>
+        <a href="preview.html">Preview hub</a>
+        <a href="mobile-preview.html">Mobile preview</a>
+      </nav>
+      <a class="button button-secondary" href="index.html">Back Home</a>
+    </header>
+
+    <section class="page-intro">
+      <div class="breadcrumb"><a href="index.html">Home</a><span>›</span><span>Mobile Preview</span></div>
+      <h1>View your MAYserives website in a simulated mobile browser.</h1>
+      <p>This page shows the current landing page inside a responsive phone frame so you can preview how it behaves on a small screen.</p>
+    </section>
+
+    <section class="page-section">
+      <div class="section-header">
+        <span class="eyebrow">Mobile device view</span>
+        <h2>Interact with the site as if you're using a mobile device.</h2>
+      </div>
+      <div class="mobile-preview-shell">
+        <div class="device-frame">
+          <div class="device-notch"></div>
+          <iframe class="device-screen" src="index.html" title="MAYserives mobile preview"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature-strip">
+      <div class="feature-card">
+        <strong>Live preview</strong>
+        <span>The page loads your existing homepage inside a phone-style frame.</span>
+      </div>
+      <div class="feature-card">
+        <strong>Swipe and scroll</strong>
+        <span>Use the frame like a real mobile view to test layout and behavior.</span>
+      </div>
+      <div class="feature-card">
+        <strong>Fast testing</strong>
+        <span>Check mobile responsiveness without leaving your browser.</span>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>
+        <h3>Need a different page preview?</h3>
+        <p>Open any other page in the browser and then update the iframe `src` to test it here.</p>
+      </div>
+      <div class="footer-actions">
+        <a class="button button-secondary" href="preview.html">Preview hub</a>
+        <a class="button button-primary" href="signup.html">Sign Up</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
